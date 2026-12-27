@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>راسلنا - ركن البُن</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="cafe-name">ركن البُن</h1>
+        <button class="menu-btn">☰</button>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="menu.html">قائمة المشروبات</a></li>
+                <li><a href="story.html">حكايتنا</a></li>
+                <li><a href="contact.html">راسلنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h2>راسلنا</h2>
+            <p>عندك سؤال أو اقتراح؟ ابعتلنا</p>
+        </section>
+
+        <section class="contact-area">
+            <form id="contact-form">
+                <label for="name">الاسم</label>
+                <input type="text" id="name" required>
+
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" required>
+
+                <label for="message">رسالتك</label>
+                <textarea id="message" rows="5" required></textarea>
+
+                <button type="submit" class="main-btn">إرسال</button>
+                <p id="form-msg"></p>
+            </form>
+
+            <div class="contact-info">
+                <h3>معلومات التواصل</h3>
+                <p>📍 غزة - شارع الجامعة</p>
+                <p>📞 0599000000</p>
+                <p>🕗 يومياً من 8 الصبح لـ 11 بالليل</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 ركن البُن - كل الحقوق محفوظة</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
