@@ -1,0 +1,307 @@
+/* ===== متغيرات الألوان ===== */
+:root {
+    --main-color: #6f4e37;
+    --light-color: #f5ebe0;
+    --dark-color: #3b2a20;
+    --hover-color: #d4a373;
+    --white: #ffffff;
+}
+
+/* ===== إعدادات عامة ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+    line-height: 1.7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* ===== الهيدر (Flexbox) ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--dark-color);
+    padding: 15px 40px;
+}
+
+.cafe-name {
+    color: var(--light-color);
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--hover-color);
+}
+
+/* زر القائمة مخفي على الكمبيوتر */
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ===== قسم الترحيب ===== */
+.welcome {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/shop.jpg");
+    background-color: var(--dark-color);
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+}
+
+.welcome h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* ===== الزر الرئيسي ===== */
+.main-btn {
+    display: inline-block;
+    background-color: var(--main-color);
+    color: var(--white);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.main-btn:hover {
+    background-color: var(--hover-color);
+    transform: scale(1.05);
+}
+
+/* ===== عنوان الصفحات ===== */
+.page-title {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.page-title h2 {
+    color: var(--main-color);
+    font-size: 32px;
+}
+
+/* ===== كروت المشروبات (Grid) ===== */
+.drinks {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px 40px 50px;
+}
+
+.drink-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.drink-card:hover {
+    transform: translateY(-8px);
+}
+
+.drink-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.drink-card h3 {
+    margin: 10px 0 5px;
+}
+
+.price {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: var(--main-color);
+    color: var(--white);
+    padding: 3px 15px;
+    border-radius: 15px;
+}
+
+/* ===== صفحة حكايتنا ===== */
+.story-text {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 40px;
+}
+
+.story-text img {
+    width: 45%;
+    border-radius: 12px;
+}
+
+.story-text p {
+    font-size: 18px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px 40px 50px;
+}
+
+.feature-box {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    border-top: 4px solid var(--main-color);
+}
+
+.feature-box h3 {
+    color: var(--main-color);
+    margin-bottom: 8px;
+}
+
+/* ===== صفحة راسلنا ===== */
+.contact-area {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    padding: 20px 40px 50px;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+#contact-form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: var(--main-color);
+}
+
+#form-msg {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.contact-info {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.contact-info h3 {
+    color: var(--main-color);
+    margin-bottom: 10px;
+}
+
+/* ===== الفوتر ===== */
+footer {
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== الموبايل (768px أو أقل) ===== */
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .welcome h2 {
+        font-size: 28px;
+    }
+
+    .drinks,
+    .features,
+    .contact-area {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .story-text {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .story-text img {
+        width: 100%;
+    }
+}
